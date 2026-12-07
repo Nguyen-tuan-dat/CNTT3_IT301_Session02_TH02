@@ -28,7 +28,7 @@ Các hàm nghiệp vụ trong `kho_sach.py` không gọi `input()` hoặc `print
 
 Không được sắp xếp trực tiếp `books` vì thao tác đó sẽ thay đổi thứ tự lưu trữ ban đầu. Thứ tự kho có ý nghĩa riêng (ví dụ thứ tự nhập sách) và các chức năng xem kho cần giữ nguyên thứ tự đó.
 
-`top_stock` dùng `sorted`, tạo một danh sách mới được sắp xếp theo số lượng tồn giảm dần. Python dùng thuật toán sắp xếp ổn định, vì vậy các sách có số lượng tồn bằng nhau vẫn giữ thứ tự tương đối ban đầu. Sau đó lấy tối đa `k` phần tử đầu tiên.
+`top_stock` dùng `sorted`, tạo một danh sách mới được sắp xếp theo số lượng tồn giảm dần. Trong Python dùng thuật toán sắp xếp là ổn định, vì vậy các sách có số lượng tồn bằng nhau vẫn giữ thứ tự tương đối ban đầu. Sau đó lấy tối đa `k` phần tử đầu tiên ra.
 
 Với `n` là số đầu sách, danh sách kết quả sắp xếp cần tối đa **O(n) bộ nhớ phụ**. Danh sách kho gốc không bị thay đổi.
 
